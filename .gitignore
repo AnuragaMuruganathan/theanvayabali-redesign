@@ -4,3 +4,6 @@ next-env.d.ts
 .vercel
 .env*
 *.log
+
+.vercel
+.env*
